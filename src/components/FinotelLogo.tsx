@@ -1,4 +1,4 @@
-export function HospitFinLogo({ collapsed = false }: { collapsed?: boolean }) {
+export function FinotelLogo({ collapsed = false }: { collapsed?: boolean }) {
   return (
     <div className="flex items-center gap-2">
       <div className="flex h-[26px] w-[26px] items-center justify-center rounded-[6px] bg-primary text-primary-foreground">
@@ -9,7 +9,7 @@ export function HospitFinLogo({ collapsed = false }: { collapsed?: boolean }) {
         </svg>
       </div>
       {!collapsed && (
-        <span className="text-[15px] font-semibold text-sidebar-foreground tracking-tight">HospitFin</span>
+        <span className="text-[15px] font-semibold text-sidebar-foreground tracking-tight">Finotel</span>
       )}
     </div>
   );

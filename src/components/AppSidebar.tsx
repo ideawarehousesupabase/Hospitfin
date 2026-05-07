@@ -3,7 +3,7 @@ import {
   LayoutDashboard, TrendingUp, FlaskConical, Wallet, Bell,
   BarChart3, FileText, Upload, GitBranch, HelpCircle, X,
 } from "lucide-react";
-import { HospitFinLogo } from "./HospitFinLogo";
+import { FinotelLogo } from "./FinotelLogo";
 import { useStore, useActiveProperty } from "@/lib/store";
 import { cn } from "@/lib/utils";
 
@@ -43,7 +43,7 @@ export function AppSidebar({ open, onClose }: { open: boolean; onClose: () => vo
         )}
       >
         <div className="flex items-center justify-between px-4 py-4">
-          <HospitFinLogo />
+          <FinotelLogo />
           <button
             onClick={onClose}
             className="rounded p-1 text-sidebar-muted hover:text-sidebar-foreground lg:hidden"

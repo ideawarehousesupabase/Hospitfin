@@ -17,7 +17,7 @@ import {
 import { db } from "./firebase";
 import bcrypt from "bcryptjs";
 
-const AUTH_KEY = "hospitfin.auth";
+const AUTH_KEY = "finotel.auth";
 const USERS_COLLECTION = "users";
 const BCRYPT_SALT_ROUNDS = 10;
 

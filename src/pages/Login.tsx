@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { useNavigate, useLocation } from "react-router-dom";
 import { useAuth } from "@/lib/auth";
-import { HospitFinLogo } from "@/components/HospitFinLogo";
+import { FinotelLogo } from "@/components/FinotelLogo";
 import { Loader2, Eye, EyeOff, UserPlus, LogIn } from "lucide-react";
 
 type Mode = "login" | "register";
@@ -83,7 +83,7 @@ export default function Login() {
     >
       <div className="absolute left-6 top-6">
         <div className="rounded-md bg-sidebar px-3 py-2">
-          <HospitFinLogo />
+          <FinotelLogo />
         </div>
       </div>
 
@@ -96,13 +96,13 @@ export default function Login() {
             <UserPlus className="h-5 w-5 text-primary" />
           )}
           <h1 className="text-[20px] font-semibold text-foreground">
-            {mode === "login" ? "Sign in to HospitFin" : "Create your account"}
+            {mode === "login" ? "Sign in to Finotel" : "Create your account"}
           </h1>
         </div>
         <p className="mt-1 text-[13px] text-muted-foreground">
           {mode === "login"
             ? "Financial intelligence for independent hotels."
-            : "Register to get started with HospitFin."}
+            : "Register to get started with Finotel."}
         </p>
 
         <form onSubmit={onSubmit} className="mt-6 space-y-4">

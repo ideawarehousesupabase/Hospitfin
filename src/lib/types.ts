@@ -1,4 +1,4 @@
-// HospitFin core types
+// Finotel core types
 export type WeekRow = {
   weekStart: string; // ISO date Monday
   weekLabel: string; // "W1", "W2"...

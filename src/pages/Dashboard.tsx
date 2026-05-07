@@ -282,7 +282,7 @@ export default function Dashboard() {
       </div>
 
       {/* Workflow strip */}
-      <SectionCard title="Workflow" subtitle="The HospitFin financial cycle">
+      <SectionCard title="Workflow" subtitle="The Finotel financial cycle">
         <div className="flex items-stretch gap-2 overflow-x-auto pb-2">
           {WORKFLOW.map((step, i) => (
             <div key={step.num} className="flex items-center gap-2">

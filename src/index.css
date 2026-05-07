@@ -4,7 +4,7 @@
 @tailwind components;
 @tailwind utilities;
 
-/* HospitFin design tokens. All colors HSL. */
+/* Finotel design tokens. All colors HSL. */
 @layer base {
   :root {
     --background: 220 20% 98%;        /* #F8F9FB page bg */

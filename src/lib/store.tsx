@@ -3,7 +3,7 @@ import type { WeekRow, ForecastRow, Alert, Property } from "./types";
 import { generateSeedHistory } from "./seed";
 import { computeKpis, generateAlerts, generateForecast } from "./engine";
 
-const STORAGE_KEY = "hospitfin.v1";
+const STORAGE_KEY = "finotel.v1";
 
 type StoreState = {
   properties: Property[];
